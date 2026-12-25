@@ -1,0 +1,30 @@
+{
+  "name": "frillou-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ten macarons stand in a row, on phones in a tower, and each has a button. A box fills row by row while you choose. Allergens come straight from the ingredients.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite --mode demo",
+    "build": "tsc --noEmit && vite build",
+    "build:demo": "tsc --noEmit && vite build --mode demo",
+    "doctor": "online-store-engine doctor",
+    "setup": "online-store-engine setup"
+  },
+  "dependencies": {
+    "@profitstudio/online-store-engine": "1.0.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.3.16",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "typescript": "6.0.3",
+    "vite": "8.4.5"
+  }
+}

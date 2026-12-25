@@ -1,0 +1,24 @@
+# Asks for a new build when the shop changed, so search engines read the
+# current products and prices. It only compares public information and needs no
+# secret. Shoppers never wait for it: the website shows changes at once.
+name: Refresh the website
+on:
+  schedule: [{ cron: '17 4 * * *' }]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: node scripts/refresh.mjs
+      - run: |
+          git add .store-version
+          git diff --cached --quiet && exit 0
+          git config user.name "Shop refresh"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh the website"
+          git push

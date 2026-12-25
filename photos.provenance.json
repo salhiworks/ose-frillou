@@ -1,0 +1,999 @@
+{
+ "summary": "52 pictures, made from 41 generated ones. None is a photograph and none shows a product that exists: Frillou and everything it sells are made up.",
+ "license": "Generated with Higgsfield. Its terms (read 2026-12-24, dated 2026-12-16) leave the pictures to the account that made them, allow commercial use and passing the rights on (4.4), and forbid removing marks of origin (5.5).",
+ "redistribution": "Yes, as part of this website. Replace them with photographs of what you really bake before you sell anything.",
+ "processing": "scripts/pictures.mjs makes every file from the originals: ground evened (scripts/even.mjs), cut, resized to 480, 960, 1600 and 2400 px, saved as WebP with the standard mark for generated pictures.",
+ "checked": "2026-12-25",
+ "counted": {
+  "one-of-each": 10,
+  "one-of-each-wide": 10,
+  "shelf": 10,
+  "tower": 10,
+  "halves": 10,
+  "taking": 24,
+  "box-orchard-24": 24,
+  "box-orchard-12": 12,
+  "box-teatime-24": 24,
+  "box-teatime-12": 12,
+  "box-after-dinner-24": 24,
+  "box-after-dinner-12": 12
+ },
+ "photos": [
+  {
+   "file": "shelf.png",
+   "shows": "Ten macarons of ten flavours in one line",
+   "pictures": [
+    "shelf"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "85c2960c-810a-4721-87b3-86414593c847",
+   "date": "2026-12-24",
+   "references": [
+    "882b67d8-1882-4998-b35c-61f01bef9f88",
+    "a2c97d16-290d-4c90-945f-4e674caf1086"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge.",
+    "The Earl Grey macaron came out lilac; it was turned to the blue-grey it has in its other pictures.",
+    "Cut to the part that is used."
+   ],
+   "sha256": "0d14d41da944e8ef081bf816821592b24fae1b3a489dd42291df84bf81ddabfa",
+   "prompt": "Same shoot, same clear confectioner's pink seamless ground and wall, same hard window sun from the upper left, same soft-edged shadows to the right as the references. No box. Exactly ten French macarons stand on their edge side by side in one straight line on the pink table, like books on a shelf, each touching the next, seen straight from the front so that each one shows its two shells and the ruffled feet as vertical bands with the filling between them. From left to right, one of each: raspberry red with dark red jam, apricot orange with orange jam, lemon yellow with yellow curd, pistachio green with pale green cream, pale grey-blue with tiny black specks and cream filling, blackcurrant purple with black-purple jam, rose pink with white cream, vanilla ivory with cream, caramel brown with dark caramel, dark chocolate brown with dark ganache. They are large: the line runs from 3 percent to 97 percent of the frame width, and each macaron is as tall as about two fifths of the frame height. Table level is at three quarters of the frame height; clean empty pink wall above and clean pink table below. Every macaron is slightly different: small tilts of a few degrees, its own ruffle. 85mm lens, f/16, everything sharp. A photograph, not a render. No text, no letters, no logo."
+  },
+  {
+   "file": "tower.png",
+   "shows": "A tower of the ten flavours",
+   "pictures": [
+    "tower"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "5556879b-7b9e-4cae-b673-c6cb36ccbd7d",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086",
+    "b9333d23-07fc-4940-82d2-ea1dcb32fd7d"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge.",
+    "The Earl Grey macaron came out lilac; it was turned to the blue-grey it has in its other pictures.",
+    "Cut to the part that is used."
+   ],
+   "sha256": "4f8197482fa397aa8e532f173dd854997eca53800740dff371f9243a6886ec2b",
+   "prompt": "Commercial food photograph, same shoot as the references: same clear strawberry-milk pink seamless ground, same clear window sun from the upper left. A tall, slightly wobbly tower of exactly ten French macarons lying flat one on top of the other, a little off-centre from each other, playful but believable, each a different flavour. From the bottom to the top: dark chocolate brown, salted caramel tan, vanilla cream white, pale petal-pink rose, violet blackcurrant, pale blue-grey Earl Grey, fresh green pistachio, lemon yellow, apricot orange, and raspberry crimson on top. All ten the same size. The tower stands centred on the pink table with the whole tower in the frame, about 78 percent of the frame height, empty pink above and at the sides, its long crisp soft-edged shadow falling to the lower right. Eye-level camera, 85mm lens, f/11, all sharp. Real pastry texture, ruffled feet, neat fillings. A photograph, not a render. No text, no letters, no logo."
+  },
+  {
+   "file": "raspberry.png",
+   "shows": "One raspberry macaron",
+   "pictures": [
+    "raspberry"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "a2c97d16-290d-4c90-945f-4e674caf1086",
+   "date": "2026-12-24",
+   "references": [
+    "8f9392f9-da8a-4e94-a589-75f4c84edd5f"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "647cd4361f9d82111832a2caf0eae829f1223124a36bced230618ec9264e7f6b",
+   "prompt": "Edit this photograph. Keep the camera, the framing, the position and size of the macaron, the window light, the shadow and the clear strawberry-milk pink ground exactly as they are. Changes: remove the four crumbs from the table, so the ground is clean and even; make the shells a vivid, slightly cooler raspberry colour (hex CE2A55); make the filling a little thicker, one neat smooth layer of glossy raspberry filling that reaches the edge of the shells. Real pastry texture with fine matte almond grain and a delicate ruffled foot. A photograph, not a render. No text, no letters, no logo."
+  },
+  {
+   "file": "raspberry-open.png",
+   "shows": "Raspberry, cut in half",
+   "pictures": [
+    "cut-raspberry"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "18c6d1de-e17d-407e-be64-5a81288f0072",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "e9e0562a645bc0393dc9aef7bbd3e0fe0f41d8add26e766145d09e17f6f68319",
+   "prompt": "Same shoot, same camera height, same clear pink seamless ground, same window sun and same shadow direction as the reference. The same raspberry macaron, cut cleanly in half with a sharp knife: one half stands on the pink table with its flat cut face turned straight to the camera, the other half leans behind it. The cut face shows the thin smooth crisp shell on the outside, a moist, fine, even almond crumb inside, and one neat glossy layer of raspberry jam in the middle. Three or four tiny crumbs. The group fills about 62 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro lens, f/13, all sharp. A photograph, not a render. No text, no letters, no logo."
+  },
+  {
+   "file": "box-empty.png",
+   "shows": "The empty box for four rows, from above",
+   "pictures": [
+    "empty-box"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "82ccd4b8-54a1-47c4-bfc2-5ce7ceef3385",
+   "date": "2026-12-24",
+   "references": [
+    "b14a5b70-6907-4e59-a80b-3c7a74b2c0a6"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge.",
+    "Cut to the part that is used."
+   ],
+   "sha256": "c531fe2dffc1cf587b2ee4a62925322da19a23051d43a9d0e9cccd18011af20a",
+   "prompt": "Edit this photograph. Remove all 24 macarons, so that the open box lies there empty: the dark plum box, the plain white inner tray with its four long empty slots, the three white dividers and the white end pieces stay exactly where they are. Keep camera, position, size, light, shadow and pink table exactly as they are. Clean white tray, soft inner shadows. No text, no letters, no logo."
+  },
+  {
+   "file": "ten.png",
+   "shows": "The long box with ten macarons",
+   "pictures": [
+    "one-of-each",
+    "one-of-each-wide"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "882b67d8-1882-4998-b35c-61f01bef9f88",
+   "date": "2026-12-24",
+   "references": [
+    "b9333d23-07fc-4940-82d2-ea1dcb32fd7d",
+    "a2c97d16-290d-4c90-945f-4e674caf1086"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge.",
+    "The Earl Grey macaron came out lilac; it was turned to the blue-grey it has in its other pictures.",
+    "More pink was added above and below for the upright cut."
+   ],
+   "sha256": "5ef50b6ca41e693fa30ed3e86952760a0cee3a7bbf1196af2d5da19d756225b5",
+   "prompt": "Commercial food photograph, same shoot. The long narrow dark plum gift box with white inner tray of the first reference, open, with exactly ten macarons standing on edge in one line, on the clear, clean strawberry-milk pink ground of the second reference (hex F6BACB). The box now lies exactly parallel to the lower edge of the picture, centred, seen from the front and about 40 degrees above, filling about 84 percent of the frame width, with calm empty pink above and below. From left to right: raspberry crimson, apricot orange, lemon yellow, fresh green pistachio, pale blue-grey Earl Grey with specks, violet blackcurrant, pale petal-pink rose, creamy white vanilla with tiny black seeds, golden tan salted caramel, very dark brown chocolate. Exactly ten. Clear window sun from the upper left, one crisp soft-edged shadow to the lower right. 85mm lens, f/11, all sharp, real pastry texture, small natural differences. A photograph, not a render. No text, no letters, no logo, no other props."
+  },
+  {
+   "file": "taking.png",
+   "shows": "A hand takes a lemon macaron out of a full box",
+   "pictures": [
+    "taking"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "0b185b5c-aabc-4fbe-b4db-864325ffe358",
+   "date": "2026-12-24",
+   "references": [
+    "d3a68275-3c8f-46a2-a65f-ada826fddd87"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "eeffd9a5d083ea6180e84236d02ad3a459eba3ae16151944278905cc3635d502",
+   "prompt": "Edit this photograph. Keep everything exactly as it is: hand, box, light, camera. One change only: the lemon-yellow row must hold exactly five macarons standing on edge in the tray, so that with the one in the hand there are six; add one more lemon macaron in the empty place directly left of the first one in the row, leaving one single empty place beside the hand. The two loose window shadows on the table at the upper right corner and at the lower left are removed, so that the table is clean, even pink. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "gift.png",
+   "shows": "Three closed boxes with a ribbon",
+   "pictures": [
+    "gift"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "fd490712-214c-4764-b30b-2d837f9ec276",
+   "date": "2026-12-24",
+   "references": [
+    "882b67d8-1882-4998-b35c-61f01bef9f88",
+    "a2c97d16-290d-4c90-945f-4e674caf1086"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "23a9ecaf6a72fabce0045e6605b6a4afb113e190cf6c3b4edb65cf9ab76062aa",
+   "prompt": "Commercial product photograph, same shoot: the clear strawberry-milk pink seamless ground and the window sun from the upper left of the second reference, the matte dark plum paper of the box in the first reference. Three closed rigid gift boxes with plain lids, all in the same matte dark plum paper, stacked neatly: at the bottom a large flat nearly square box, on it a flat box half as deep, on top one long narrow box. A single lemon-yellow cotton ribbon, 15 mm wide, goes once around the whole stack and is tied on top in one simple loose bow. The boxes are completely plain: no text, no letters, no logo, no label. Centred, about 62 percent of the frame width, a little below the middle, empty pink above. Camera about 20 degrees above, 85mm lens, f/11, all sharp, real paper texture and slightly soft edges, crisp soft-edged shadow to the lower right. A photograph, not a render."
+  },
+  {
+   "file": "halves.png",
+   "shows": "Ten macarons cut in half",
+   "pictures": [
+    "halves"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "0a6500aa-f8c8-4198-8189-cb669c17b135",
+   "date": "2026-12-24",
+   "references": [
+    "18c6d1de-e17d-407e-be64-5a81288f0072",
+    "85c2960c-810a-4721-87b3-86414593c847"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge.",
+    "Cut to the part that is used."
+   ],
+   "sha256": "add89ce34212c41c80a22a77d697507059dfc49b7d1e0a1d9dc69a376765f1a8",
+   "prompt": "Same shoot, same pink seamless ground, same hard window sun from the upper left and shadow direction as the first reference. Ten macaron halves in two loose rows of five, each a macaron cut cleanly through the middle with a sharp knife and turned so that the cut face looks at the camera: thin crisp shell, moist almond crumb, and the filling in the middle. One half of each flavour, in the order and colours of the second reference: back row raspberry with dark red jam, apricot with orange jam, lemon with yellow curd, pistachio with pale green cream, grey-blue with ivory cream; front row blackcurrant with nearly black jam, rose pink with white cream, vanilla ivory with vanilla cream, caramel brown with dark caramel, dark chocolate with dark ganache. A few crumbs. Even spacing, every half fully visible, none overlapping. 100mm macro, f/16, all sharp. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "two-apricot.png",
+   "shows": "Apricot",
+   "pictures": [
+    "apricot"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "debd9c68-de3b-4fed-b7f4-345659db8a10",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086",
+    "2d318a2d-46c6-4d54-aeac-0344ccb5104a"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "4008c89d7131c680606a7a1807f095acdc246b9e50a2d24dbc035ab6c95c23f6",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction, same camera height as the first reference. Two apricot orange macarons with glossy apricot jam, colours as in the second reference: one lies flat, the second is stacked on it, moved a little to the right and slightly tilted. Not a copy of the reference macaron: new shells with their own fine, irregular ruffled feet, one a little wider than the other. The group fills about 56 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "cut-apricot.png",
+   "shows": "Apricot, cut or opened",
+   "pictures": [
+    "cut-apricot"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "f6bc2425-135a-46df-8b02-51f0a674a1d7",
+   "date": "2026-12-24",
+   "references": [
+    "18c6d1de-e17d-407e-be64-5a81288f0072",
+    "debd9c68-de3b-4fed-b7f4-345659db8a10"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "7e2d456e814394af531978ab49e4828d84c8922d9a5a475fec8d6c0572eb4df8",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction as the first reference. An apricot orange macaron from the second reference cut cleanly in two with a sharp knife: both halves stand side by side with the cut faces towards the camera, the right one turned a little away. The cut shows thin crisp shell, moist orange almond crumb and a thick layer of glossy apricot jam. A few orange crumbs. The group fills about 64 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "two-lemon.png",
+   "shows": "Lemon",
+   "pictures": [
+    "lemon"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "ca1b583e-83f0-4a23-8fb4-3ee864c0fa41",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086",
+    "673ed748-d73a-4187-91db-a9585f68b28f"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "85a91e1f9a30c0bacda3916d79dbd7dd7a69fd94f21a5ccbde7680a0c9c66612",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction, same camera height as the first reference. One lemon yellow macaron with pale lemon curd, colours as in the second reference, standing on its edge and turned about 35 degrees, so that its round smooth top shell faces the camera on the left and the ruffled feet and the filling show on the right. Its own fine irregular ruffle, a tiny flat spot where it stands. It fills about 50 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "cut-lemon.png",
+   "shows": "Lemon, cut or opened",
+   "pictures": [
+    "cut-lemon"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "3eadebba-df53-4223-8157-5e808735dd64",
+   "date": "2026-12-24",
+   "references": [
+    "18c6d1de-e17d-407e-be64-5a81288f0072",
+    "ca1b583e-83f0-4a23-8fb4-3ee864c0fa41"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "c834ae306ba36b81e5c8894e7c0042563cdff2f7964774dc3fa3eea530266004",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction as the first reference. One half of a lemon yellow macaron from the second reference, cut cleanly through the middle, very close: the cut face looks straight at the camera and shows thin crisp shell, moist yellow almond crumb and a thick layer of pale lemon curd that runs out a little at the bottom. A few yellow crumbs. It fills about 60 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "two-pistachio.png",
+   "shows": "Pistachio",
+   "pictures": [
+    "pistachio"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "4aa81f07-898f-4d4a-a0e9-f68d12cb45b4",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086",
+    "3c57886f-e735-4e43-a5f2-1118962f1365"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "ade1962aaf8ae482b73b9fe1d4b75870b9dce015f33b8b0c9ca33e63b90d12c8",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction, same camera height as the first reference. Pistachio green macarons with pale green cream, colours as in the second reference: one lies flat, a second one leans against it at a steep angle on the right side, showing its round top shell. New shells with their own low, dense, irregular ruffled feet, a few green nut specks in the shell. The group fills about 62 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "cut-pistachio.png",
+   "shows": "Pistachio, cut or opened",
+   "pictures": [
+    "cut-pistachio"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "825fbcdc-4c8e-404b-abf9-0348c955b176",
+   "date": "2026-12-24",
+   "references": [
+    "18c6d1de-e17d-407e-be64-5a81288f0072",
+    "4aa81f07-898f-4d4a-a0e9-f68d12cb45b4"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "313c21b8c5c8600ec03c34f2024989a948e304f5ff77aa9d490111a550dbb4fa",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction as the first reference. A pistachio green macaron from the second reference cut cleanly in two: one half stands with its cut face to the camera, the other half lies in front on the right, and beside them lie three shelled green pistachio kernels. The cut shows thin crisp shell, moist green almond crumb and a thick layer of pale green cream with tiny nut pieces. The group fills about 64 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "two-earl-grey.png",
+   "shows": "Earl Grey",
+   "pictures": [
+    "earl-grey"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "5ebc57de-a36c-4508-8cbe-9567798a880c",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086",
+    "880f0d04-f742-4aab-903e-663d72bfd216"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "3de6b430a3180d8b02a5ed663f51e0dc5483e2852bd9ebb453affcdda3268454",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction as the first reference, but the camera is higher, looking down about 45 degrees. One pale grey-blue macaron with tiny black tea specks and ivory cream, colours as in the second reference, lying flat, its round top shell clearly visible, a slightly domed shell with its own wide, open ruffled foot, the filling just showing. It fills about 52 percent of the frame width, centred, a little below the middle, empty pink around it. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "cut-earl-grey.png",
+   "shows": "Earl Grey, cut or opened",
+   "pictures": [
+    "cut-earl-grey"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "75518550-4b59-4800-83fd-049035340f6e",
+   "date": "2026-12-24",
+   "references": [
+    "18c6d1de-e17d-407e-be64-5a81288f0072",
+    "5ebc57de-a36c-4508-8cbe-9567798a880c"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "1edbbf3cb30a984cac570741b8a404c76b8aac8dad37357e69cfc1737a3e6f86",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction as the first reference. A pale grey-blue macaron with tiny black tea specks from the second reference, cut cleanly in two: the two halves are stacked, the upper one shifted to the right, both cut faces to the camera. The cut shows thin crisp shell, moist grey-blue almond crumb with tea specks and a thick layer of ivory cream. A few crumbs. The group fills about 56 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "two-blackcurrant.png",
+   "shows": "Blackcurrant",
+   "pictures": [
+    "blackcurrant"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "5b93e135-83d0-453d-8fcb-f1326d0003a0",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086",
+    "1db58f3a-808e-4d71-9bfa-3204d2fc2011"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "adda9473ffab9538dd948a79957614ab30c7e9f640604486836393becbacaec1",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction, same camera height as the first reference. Three blackcurrant purple macarons with nearly black jam, colours as in the second reference, in a small leaning stack: two lie flat on each other, not quite aligned, the third stands on its edge and leans on their right side. New shells, each with its own thin irregular ruffled foot. The group fills about 62 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "cut-blackcurrant.png",
+   "shows": "Blackcurrant, cut or opened",
+   "pictures": [
+    "cut-blackcurrant"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "d1681ced-984d-48e5-bd44-ae8ee2e59d73",
+   "date": "2026-12-24",
+   "references": [
+    "18c6d1de-e17d-407e-be64-5a81288f0072",
+    "5b93e135-83d0-453d-8fcb-f1326d0003a0"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "cbfc0958f71e1e228557ffd8bc9520ddb8555a3f0a201fd7ded7986a2b4059ef",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction as the first reference. A blackcurrant purple macaron from the second reference cut cleanly in two: one half stands with its cut face to the camera on the right, the other leans on it from behind on the left, showing its round top. The cut shows thin crisp shell, moist purple almond crumb and a thick layer of glossy, nearly black jam with a small drop running down. A few purple crumbs. The group fills about 62 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "two-rose.png",
+   "shows": "Rose",
+   "pictures": [
+    "rose"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "e08ec287-72d6-413d-952f-7a8533707bdf",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086",
+    "1c41119f-cdc1-4288-86da-12b5918e9f4e"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "a4f30b3e1e939a2d1408ddba01458b351f8a42027047b837bfaf5aa931887e81",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction, same camera height as the first reference. Two rose pink macarons with white cream, colours as in the second reference but a little deeper pink than the ground so that they stand out clearly: both stand on their edge side by side, slightly turned away from each other like a pair of wheels, showing ruffled feet and cream. New shells with a tall frilly ruffle. The group fills about 56 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "cut-rose.png",
+   "shows": "Rose, cut or opened",
+   "pictures": [
+    "cut-rose"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "1e2d9209-11da-4a21-beae-5dfc58e547ef",
+   "date": "2026-12-24",
+   "references": [
+    "18c6d1de-e17d-407e-be64-5a81288f0072",
+    "e08ec287-72d6-413d-952f-7a8533707bdf"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "27d86febe9d694f1289737eac43e6e30f8bf4751777512386e647d537c46c57b",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction as the first reference. A rose pink macaron from the second reference, a little deeper pink than the ground, with one bite taken out of it at the front, lying flat: the bite shows thin crisp shell, moist pink almond crumb and a thick layer of white cream. A few pink crumbs beside it. It fills about 54 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "two-vanilla.png",
+   "shows": "Vanilla",
+   "pictures": [
+    "vanilla"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "2f5773ea-2130-45ca-9862-2212248b4de2",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086",
+    "0ee88409-c78d-4919-ae4b-39a82bcdb8b7"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "09e16b75bdeffadf230b5e789f57bba9767d9ff3cb5a5e7ad5f15b6db3e0b53c",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction, same camera height as the first reference. One warm ivory vanilla macaron with fine black vanilla specks and thick vanilla cream, colours as in the second reference, lying flat, with its top shell lifted off and leaning against its right side, so that the piped swirl of vanilla cream on the bottom shell can be seen. New shells with their own soft uneven ruffled foot. The group fills about 60 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "cut-vanilla.png",
+   "shows": "Vanilla, cut or opened",
+   "pictures": [
+    "cut-vanilla"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "910cb8ea-d18a-4ef0-bfea-68a8ef5a17a3",
+   "date": "2026-12-24",
+   "references": [
+    "18c6d1de-e17d-407e-be64-5a81288f0072",
+    "2f5773ea-2130-45ca-9862-2212248b4de2"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "09a9acc093c4fae41a711def8c49ca1a1dfd0f04fb5d4ae60ae0923fd9fb2d6e",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction as the first reference. A warm ivory vanilla macaron from the second reference cut cleanly in two: both halves stand next to each other, cut faces to the camera, at a slight angle like an open book. The cut shows thin crisp shell, moist ivory almond crumb with black vanilla specks and a thick layer of vanilla cream. A few pale crumbs. The group fills about 64 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "two-salted-caramel.png",
+   "shows": "Salted caramel",
+   "pictures": [
+    "salted-caramel"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "6494410c-11ba-4f7b-a5ac-d9a4f62ce2a5",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086",
+    "cc3c3f3b-3d62-4839-956c-15dd9ac8bde5"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "36caf12a5e2b70b10e5523eade0451893f74a9a566c0eb21bc9d7bf836b45488",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction, same camera height as the first reference. Three caramel brown macarons with dark glossy caramel, a few sea salt flakes on the top one, colours as in the second reference, stacked in a slightly crooked little tower of three. New shells, each with its own irregular ruffled foot, one drop of caramel at an edge. The tower fills about 44 percent of the frame width, centred, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "cut-salted-caramel.png",
+   "shows": "Salted caramel, cut or opened",
+   "pictures": [
+    "cut-salted-caramel"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "d23243a0-6e0b-42d8-9c12-c2dfdd1429e2",
+   "date": "2026-12-24",
+   "references": [
+    "18c6d1de-e17d-407e-be64-5a81288f0072",
+    "6494410c-11ba-4f7b-a5ac-d9a4f62ce2a5"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "952e50f6eb755f23b490d26e2da7da6b43604e85ebe33c1a73d5716f587725cd",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction as the first reference. A caramel brown macaron from the second reference cut cleanly in two and just pulled apart: a soft thread of dark glossy caramel still hangs between the two halves, cut faces to the camera. The cut shows thin crisp shell, moist brown almond crumb and a thick layer of flowing caramel. A few sea salt flakes on the ground. The group fills about 66 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "two-dark-chocolate.png",
+   "shows": "Dark chocolate",
+   "pictures": [
+    "dark-chocolate"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "eb3155ef-42c4-437a-99d9-89c345df6e03",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086",
+    "431c73fd-0b67-4451-973e-99128861ef25"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "5400d5b697f73cad7a4a410ce86d19e094823b979d1c856132b62c32a9344be6",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction, same camera height as the first reference. Dark chocolate macarons with cocoa dusted shells and nearly black ganache, colours as in the second reference: one lies flat in front on the left, a second one stands on its edge behind it on the right, turned so that its round cocoa dusted top shell faces the camera. New shells with their own coarse irregular ruffled feet. The group fills about 62 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "cut-dark-chocolate.png",
+   "shows": "Dark chocolate, cut or opened",
+   "pictures": [
+    "cut-dark-chocolate"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "f1858f1c-371d-42c9-9b22-0a882d9deb3f",
+   "date": "2026-12-24",
+   "references": [
+    "18c6d1de-e17d-407e-be64-5a81288f0072",
+    "eb3155ef-42c4-437a-99d9-89c345df6e03"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "866eea243686c251a145d225a91a9ff2b047b4b91c54b2a7c55dba7f1210637e",
+   "prompt": "Same shoot, same pink seamless ground, same window sun and shadow direction as the first reference. A dark chocolate macaron from the second reference cut cleanly in two: one half lies flat with its cut face to the camera, the other half stands upright behind it on the left, cut face to the camera. The cut shows thin crisp shell dusted with cocoa, moist dark almond crumb and a thick layer of smooth, nearly black ganache. A little cocoa powder and crumbs on the ground. The group fills about 60 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro, f/13. A photograph, not a render. No text, no letters."
+  },
+  {
+   "file": "box-orchard.png",
+   "shows": "Gift box orchard, 24 macarons, from above",
+   "pictures": [
+    "box-orchard-24",
+    "row-raspberry",
+    "row-apricot",
+    "row-lemon",
+    "row-pistachio"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "b14a5b70-6907-4e59-a80b-3c7a74b2c0a6",
+   "date": "2026-12-24",
+   "references": [
+    "1de4b15a-cef7-423b-8b80-43d0fb85995c",
+    "a2c97d16-290d-4c90-945f-4e674caf1086"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge.",
+    "Cut to the part that is used.",
+    "Single rows were cut out for the box that fills."
+   ],
+   "sha256": "d3122661d03123f7bb955e06f1dd5263a559c063dd863684101ad154bb622aa4",
+   "prompt": "Edit the first photograph. Keep the camera directly above, the box, its position and size, the white tray, all 24 macarons in four rows of six and the window light exactly as they are. Changes: the table becomes the clear strawberry-milk pink of the second photograph (hex F6BACB), clean, smooth and even, without any grain lines; the lid at the right edge is removed completely, so that only the open box lies on the empty pink table. A photograph, not a render. No text, no letters, no logo."
+  },
+  {
+   "file": "twelve-orchard.png",
+   "shows": "Gift box orchard, 12 macarons, from above",
+   "pictures": [
+    "box-orchard-12"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "eea975ea-7821-4d65-9ab4-a1322670d9c8",
+   "date": "2026-12-24",
+   "references": [
+    "b14a5b70-6907-4e59-a80b-3c7a74b2c0a6"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge.",
+    "Cut to the part that is used."
+   ],
+   "sha256": "a3c3d91933b74ed96878f19af6a2343a72ee2eb325b0525d77ce0e72dcccc44c",
+   "prompt": "Same photograph, same pink ground, same light and shadow direction, same plum box with white inside, same camera straight above, same scale and same macarons, but a smaller box with only TWO compartments, one above the other, instead of four. The box is as wide as before and half as tall, placed in the middle of the picture, with its shadow to the lower right. Each compartment holds exactly six macarons on their edge, twelve macarons in all: upper row three raspberry red then three apricot orange; lower row three lemon yellow then three pistachio green. Nothing else in the picture. A photograph, not a render. No text, no logo."
+  },
+  {
+   "file": "box-teatime.png",
+   "shows": "Gift box teatime, 24 macarons, from above",
+   "pictures": [
+    "box-teatime-24",
+    "row-earl-grey",
+    "row-blackcurrant",
+    "row-rose"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "c5bec37c-c998-4cca-9a4d-e92cc57958ec",
+   "date": "2026-12-24",
+   "references": [
+    "b14a5b70-6907-4e59-a80b-3c7a74b2c0a6"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge.",
+    "Cut to the part that is used.",
+    "Single rows were cut out for the box that fills."
+   ],
+   "sha256": "467633aeaf91a952c8fba17ec5ce79a86e79be102257c5a6e2be10cb3ab2aa02",
+   "prompt": "Edit this photograph. The box, tray, dividers, camera, positions, light, shadow and pink table stay exactly as they are, and there are still four rows of exactly six macarons standing on edge in the same places. Only the flavours change. Top row: six Earl Grey macarons, shells pale cornflower blue-grey (hex 93AED0) with fine dark specks, ivory cream filling. Second row: six blackcurrant macarons, shells violet purple (hex 6B3A86), very dark purple jam filling. Third row: six rose macarons, shells pale petal pink (hex F9C9D4), white cream filling. Bottom row: six vanilla macarons, shells creamy white (hex FFF8E6) with tiny black vanilla seeds, white cream filling. Real pastry texture, ruffled feet, small natural differences. No text, no letters, no logo."
+  },
+  {
+   "file": "twelve-teatime.png",
+   "shows": "Gift box teatime, 12 macarons, from above",
+   "pictures": [
+    "box-teatime-12"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "8588a1e6-ad91-490e-86df-ddd115a9471d",
+   "date": "2026-12-24",
+   "references": [
+    "b14a5b70-6907-4e59-a80b-3c7a74b2c0a6",
+    "c5bec37c-c998-4cca-9a4d-e92cc57958ec"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge.",
+    "Cut to the part that is used."
+   ],
+   "sha256": "b64bc35d0da0fc0a2b8c91d8a33e69908c6685b5afd9e25daeec1eac74637c7d",
+   "prompt": "Same photograph as the first picture, same pink ground, same light and shadow direction, same plum box with white inside, same camera straight above, same scale, but a smaller box with only TWO compartments, one above the other, instead of four. The box is as wide as before and half as tall, placed in the middle of the picture, with its shadow to the lower right. Each compartment holds exactly six macarons on their edge, twelve macarons in all, with the flavours of the second picture: upper row three grey-blue with cream then three blackcurrant purple; lower row three rose pink with white cream then three ivory vanilla. Nothing else in the picture. A photograph, not a render. No text, no logo."
+  },
+  {
+   "file": "box-after-dinner.png",
+   "shows": "Gift box after dinner, 24 macarons, from above",
+   "pictures": [
+    "box-after-dinner-24",
+    "row-dark-chocolate",
+    "row-salted-caramel",
+    "row-vanilla"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "8dc74aff-44b2-4ceb-bae4-a7158a6fb4c3",
+   "date": "2026-12-24",
+   "references": [
+    "b14a5b70-6907-4e59-a80b-3c7a74b2c0a6"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge.",
+    "Cut to the part that is used.",
+    "Single rows were cut out for the box that fills."
+   ],
+   "sha256": "4f501ef33692add6533dd01e2e602190a75617d00d77ee04c652c437868e5f5c",
+   "prompt": "Edit this photograph. The box, tray, dividers, camera, positions, light, shadow and pink table stay exactly as they are, and there are still four rows of exactly six macarons standing on edge in the same places. Only the flavours change. Top row: six dark chocolate macarons, shells very dark bitter-chocolate brown (hex 3A211A), dark ganache filling. Second row: six salted caramel macarons, shells golden caramel tan (hex C98A45), amber caramel filling. Third row: six vanilla macarons, shells creamy white (hex FFF8E6) with tiny black vanilla seeds, white cream filling. Bottom row: six raspberry macarons, shells raspberry crimson (hex CE2A55), dark red jam filling. Real pastry texture, ruffled feet, small natural differences. No text, no letters, no logo."
+  },
+  {
+   "file": "twelve-after-dinner.png",
+   "shows": "Gift box after dinner, 12 macarons, from above",
+   "pictures": [
+    "box-after-dinner-12"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "51917835-3617-4f67-873f-628f8a77b37e",
+   "date": "2026-12-24",
+   "references": [
+    "b14a5b70-6907-4e59-a80b-3c7a74b2c0a6",
+    "8dc74aff-44b2-4ceb-bae4-a7158a6fb4c3"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge.",
+    "Cut to the part that is used."
+   ],
+   "sha256": "c85e485cd0264668dd03765d8887b819ed47dfa4273feec3add527fc6f83e8c6",
+   "prompt": "Same photograph as the first picture, same pink ground, same light and shadow direction, same plum box with white inside, same camera straight above, same scale, but a smaller box with only TWO compartments, one above the other, instead of four. The box is as wide as before and half as tall, placed in the middle of the picture, with its shadow to the lower right. Each compartment holds exactly six macarons on their edge, twelve macarons in all, with the flavours of the second picture: upper row three dark chocolate brown then three caramel; lower row three ivory vanilla then three raspberry red. Nothing else in the picture. A photograph, not a render. No text, no logo."
+  },
+  {
+   "file": "butter-sables.png",
+   "shows": "Butter sablés",
+   "pictures": [
+    "butter-sables"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "8ba93494-fa6c-4933-be52-18915a4755ea",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "c22f94fca35c8827cde5a83adea06fb39ffb48bbec4a37ca8e750abd5eec69d6",
+   "prompt": "Commercial food photograph, same shoot, same camera height, same clear pink seamless ground, same window sun from the upper left and same shadow to the lower right as the reference. Instead of the macaron: a neat small pile of five thick round butter shortbread biscuits (sablés), golden pale with a slightly browned edge, sandy crumbly texture, coarse sugar crystals around the rim, one biscuit leaning against the pile and one broken in half in front to show the crumb. The group fills about 62 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro lens, f/13, all sharp. A photograph, not a render. No text, no letters, no logo, no stamp on the biscuits."
+  },
+  {
+   "file": "cut-butter-sables.png",
+   "shows": "Butter sablés, broken or cut to show the inside",
+   "pictures": [
+    "cut-butter-sables"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "5588c8b5-94f2-4e3c-aa58-2159c9d4bd3f",
+   "date": "2026-12-25",
+   "references": [
+    "18c6d1de-e17d-407e-be64-5a81288f0072",
+    "8ba93494-fa6c-4933-be52-18915a4755ea"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "64b33401ca1a587fa3034b20c55ff537e3b56bc62d9a97e4ac60dc18659d0469",
+   "prompt": "Same shoot, same camera height, same pink seamless ground, same window sun and same shadow direction as the first reference. One thick round butter shortbread biscuit from the second reference, with its sugared edge, broken in two by hand: one half stands upright on the pink table with its broken face turned straight to the camera, the other half lies flat in front on the right. The broken face shows a pale golden, dense, sandy, crumbly inside, a little darker at the baked rim, no filling. A few buttery crumbs and sugar grains beside them. Seen close, the group fills about 64 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro lens, f/13, all sharp. A photograph, not a render. No nuts, no chocolate, no jam. No text, no letters, no logo."
+  },
+  {
+   "file": "jam-windows.png",
+   "shows": "Jam windows",
+   "pictures": [
+    "jam-windows"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "e2dcc2e5-0d7b-4f55-b2c6-eac61ec5f2ed",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "5028fb8eee9d167d48e5386d0f48b789cf135828077caa2dde90547b2b932c9e",
+   "prompt": "Commercial food photograph, same shoot, same camera height, same clear pink seamless ground, same window sun from the upper left and same shadow to the lower right as the reference. Instead of the macaron: jam window biscuits. Three round sandwich biscuits of pale golden almond shortcrust with a scalloped edge, a light dusting of icing sugar, and a small round window in the top showing glossy raspberry-red jam. Two lie stacked flat, the third leans upright against them, facing the camera, so that its round window is clearly seen. The group fills about 62 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro lens, f/13, all sharp. A photograph, not a render. No text, no letters, no logo."
+  },
+  {
+   "file": "cut-jam-windows.png",
+   "shows": "Jam windows, broken or cut to show the inside",
+   "pictures": [
+    "cut-jam-windows"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "bb900943-c889-45b5-8dcd-b28b23f91057",
+   "date": "2026-12-25",
+   "references": [
+    "18c6d1de-e17d-407e-be64-5a81288f0072",
+    "e2dcc2e5-0d7b-4f55-b2c6-eac61ec5f2ed"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "f1745087e4d53895fea363e2e46420e6521af770a6128a35c622d2c606d4a7d0",
+   "prompt": "Same shoot, same camera height, same pink seamless ground, same window sun and same shadow direction as the first reference. One jam sandwich biscuit from the second reference, round with a scalloped edge, a round window in its top and a light dusting of icing sugar, cut cleanly in half through the middle of the window: one half stands with its flat cut face turned straight to the camera, the other half leans behind it and shows its top with half of the round window. The cut face shows two pale golden crumbly almond biscuit layers with a glossy layer of dark red raspberry jam between them, and the jam rising to fill the window in the middle. Three or four crumbs. Seen close, the group fills about 64 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro lens, f/13, all sharp. A photograph, not a render. No whole nuts, no chocolate, no fresh fruit. No text, no letters, no logo."
+  },
+  {
+   "file": "florentines.png",
+   "shows": "Florentines",
+   "pictures": [
+    "florentines"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "fd8b20d3-581b-452b-8b57-ed1b5ff326b0",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "1c0410d63dcd2f2cffd0970f79f642fe04d69e298aa0bda1e49cc5d0b2e50be5",
+   "prompt": "Commercial food photograph, same shoot, same camera height, same clear pink seamless ground, same window sun from the upper left and same shadow to the lower right as the reference. Instead of the macaron: florentines. Four thin round lacy caramel biscuits of flaked almonds, chopped hazelnuts and small pieces of candied orange peel; three in a low stack, the fourth leaning against the stack and turned so that its smooth dark chocolate back with fine wavy lines is seen. The group fills about 62 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro lens, f/13, all sharp. A photograph, not a render. No text, no letters, no logo."
+  },
+  {
+   "file": "cut-florentines.png",
+   "shows": "Florentines, broken or cut to show the inside",
+   "pictures": [
+    "cut-florentines"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "a1447e93-ae2c-4b21-804c-0e472b3bd3ba",
+   "date": "2026-12-25",
+   "references": [
+    "18c6d1de-e17d-407e-be64-5a81288f0072",
+    "fd8b20d3-581b-452b-8b57-ed1b5ff326b0"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "495f6db1c8b6c2a75b63c41e95d18c59cdb9fcf3fd4efc48d6970ddbc951688b",
+   "prompt": "Same shoot, same camera height, same pink seamless ground, same window sun and same shadow direction as the first reference. One thin round florentine from the second reference, snapped in two by hand: one half stands upright, leaning a little back, with its nutty top to the camera; the other half lies in front with its broken edge turned to the camera. The broken edge shows how it is built: a thin lacy layer of amber caramel full of flaked almonds, pieces of chopped hazelnut and small orange cubes of candied orange peel, on a thin even layer of dark chocolate below. A few splinters of caramel and one almond flake beside them. Seen close, the group fills about 64 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro lens, f/13, all sharp. A photograph, not a render. No green pistachios, no cherries, no raisins. No text, no letters, no logo."
+  },
+  {
+   "file": "cats-tongues.png",
+   "shows": "Cat’s tongues",
+   "pictures": [
+    "cats-tongues"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "10757973-77d3-49e5-8cf7-96df07271586",
+   "date": "2026-12-24",
+   "references": [
+    "a2c97d16-290d-4c90-945f-4e674caf1086"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "3dee790072c5ca71e1b11b86811954c32e0483db9309334123c5b2befcf3b85b",
+   "prompt": "Commercial food photograph, same shoot, same camera height, same clear pink seamless ground, same window sun from the upper left and same shadow to the lower right as the reference. Instead of the macaron: langues de chat biscuits, thin long finger-shaped butter biscuits with rounded ends, pale gold with a thin browned edge, one third of each dipped in dark chocolate. Six of them in a loose crossed pile, one leaning on the others with its chocolate end up. The group fills about 62 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro lens, f/13, all sharp. A photograph, not a render. No text, no letters, no logo."
+  },
+  {
+   "file": "cut-cats-tongues.png",
+   "shows": "Cat’s tongues, broken or cut to show the inside",
+   "pictures": [
+    "cut-cats-tongues"
+   ],
+   "origin": "generated",
+   "tool": "Higgsfield",
+   "model": "nano_banana_3",
+   "job": "39e5681e-9cd8-4ef4-9d1d-6a89f4066fdd",
+   "date": "2026-12-25",
+   "references": [
+    "18c6d1de-e17d-407e-be64-5a81288f0072",
+    "10757973-77d3-49e5-8cf7-96df07271586"
+   ],
+   "changed": [
+    "The painted pink ground was evened to one colour, so that picture and page meet without an edge."
+   ],
+   "sha256": "6b43da5b2999b68cbc57fa176e417e2c01103212c3115fc4e9ea19fb60c2712a",
+   "prompt": "Same shoot, same camera height, same pink seamless ground, same window sun and same shadow direction as the first reference. Long thin finger-shaped butter biscuits from the second reference, pale with a golden rim and one end dipped in dark chocolate. Two whole ones lie side by side at the back; in front of them one is snapped in the middle, its two pieces lying a little apart, the broken ends turned to the camera, so that one sees the thin, pale, fine, dry crisp crumb inside. One of the two pieces has the end dipped in dark chocolate, the other piece has a plain golden end. A few small crumbs. Seen close, the group fills about 66 percent of the frame width, centred, a little below the middle, empty pink above. 100mm macro lens, f/13, all sharp. A photograph, not a render. No filling, no nuts. No text, no letters, no logo."
+  }
+ ],
+ "tests": [
+  {
+   "file": "anchor1.png",
+   "job": "b504f9cc-588d-406a-8b0b-79519cadfd19",
+   "date": "2026-12-24",
+   "sha256": "4742f3716bb8be064336d67ce1fcc9cd916ded989e1345affed6e32008da0c99"
+  },
+  {
+   "file": "anchor2.png",
+   "job": "8f9392f9-da8a-4e94-a589-75f4c84edd5f",
+   "date": "2026-12-24",
+   "sha256": "69dbb61c66132b3a3131a90495d85af83574af5970f995d463a924d971843294"
+  },
+  {
+   "file": "anchor3.png",
+   "job": "0e7151f5-274e-47a5-a934-e7d7ff7267f3",
+   "date": "2026-12-24",
+   "sha256": "8cf7a5ad8c5c469d8daed917919efd6def2bab2231155c9e3a7cd9acee07d8aa"
+  },
+  {
+   "file": "apricot.png",
+   "job": "2d318a2d-46c6-4d54-aeac-0344ccb5104a",
+   "date": "2026-12-24",
+   "sha256": "3e892c8ca94ce75c36949e9e357dc0bbf34eefd0880a289eb729c9564ef1d35e"
+  },
+  {
+   "file": "blackcurrant.png",
+   "job": "1db58f3a-808e-4d71-9bfa-3204d2fc2011",
+   "date": "2026-12-24",
+   "sha256": "d5e5c19c9f1202da366bfd1c2231b4595b8d5d9e6314a12ce6311bd698322c6f"
+  },
+  {
+   "file": "box-t1.png",
+   "job": "1de4b15a-cef7-423b-8b80-43d0fb85995c",
+   "date": "2026-12-24",
+   "sha256": "f23d7f598952cace38f9726795636042a1f40d2ce61f463e25c3815f04b8ffd1"
+  },
+  {
+   "file": "dark-chocolate.png",
+   "job": "431c73fd-0b67-4451-973e-99128861ef25",
+   "date": "2026-12-24",
+   "sha256": "0f3cc6450a05d4810982a13fbad5a7c2f94a4c27bc565775b0c09fce20128648"
+  },
+  {
+   "file": "earl-grey.png",
+   "job": "880f0d04-f742-4aab-903e-663d72bfd216",
+   "date": "2026-12-24",
+   "sha256": "1eab09fc7807b59ce899d4f7d7bf26ed52724aa89b3180903e049686361b4e73"
+  },
+  {
+   "file": "hands-t1.png",
+   "job": "fc4ba142-0e40-4a71-b17e-a1b89f2cf287",
+   "date": "2026-12-24",
+   "sha256": "e9fbf7e040002197cc6e2a62a64663d97e374551d294b213ba614b1fb710049d"
+  },
+  {
+   "file": "lemon.png",
+   "job": "673ed748-d73a-4187-91db-a9585f68b28f",
+   "date": "2026-12-24",
+   "sha256": "dc47a410a657e6a954afaf6b1734b6bea8b65d32c417a1ff06286a95cbf02d2a"
+  },
+  {
+   "file": "line.png",
+   "job": "309c1131-1060-455b-96ba-9a8fde4f89e5",
+   "date": "2026-12-24",
+   "sha256": "963422415f5cf1db2d715122c6c5910193c74fb52b38338a6c7b5be06a8b1dfc"
+  },
+  {
+   "file": "pistachio.png",
+   "job": "3c57886f-e735-4e43-a5f2-1118962f1365",
+   "date": "2026-12-24",
+   "sha256": "425a3e1a343d0aeb9cfd84fe8238c099a5772c45352a321a842fe9b415f3e0fe"
+  },
+  {
+   "file": "rose.png",
+   "job": "1c41119f-cdc1-4288-86da-12b5918e9f4e",
+   "date": "2026-12-24",
+   "sha256": "7d630233fd81974102027622064d78d3d5a110509450643220ce4f321c6f4fea"
+  },
+  {
+   "file": "salted-caramel.png",
+   "job": "cc3c3f3b-3d62-4839-956c-15dd9ac8bde5",
+   "date": "2026-12-24",
+   "sha256": "df71028614984a44bf11114643872b8af861a2bfc20e1c9a50922d4bfbcd33a9"
+  },
+  {
+   "file": "ten-t1.png",
+   "job": "b9333d23-07fc-4940-82d2-ea1dcb32fd7d",
+   "date": "2026-12-24",
+   "sha256": "cc2b942dc9f6b1fe772a3c1e0517f00b9a9b30bd8873f7e0c7a7608c91e44fbb"
+  },
+  {
+   "file": "vanilla.png",
+   "job": "0ee88409-c78d-4919-ae4b-39a82bcdb8b7",
+   "date": "2026-12-24",
+   "sha256": "03c188ee8386608b45dc4ceadceab0d3c63cd35c0cf27905dce5740b2a5bbe58"
+  }
+ ]
+}

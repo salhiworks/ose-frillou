@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+dist/
+*.log
+*.tsbuildinfo
+# Private values never belong in this folder. .env.production holds public values only.
+.env
+.env.*
+!.env.production
+supabase/.temp/
