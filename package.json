@@ -15,7 +15,7 @@
     "setup": "online-store-engine setup"
   },
   "dependencies": {
-    "@profitstudio/online-store-engine": "1.0.0",
+    "@profitstudio/online-store-engine": "1.0.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },

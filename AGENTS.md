@@ -15,7 +15,7 @@ part yourself, and say what you did in one or two sentences.
 | `src/demo.ts` | Sample products, delivery, taxes and orders for the demo |
 | `src/*.tsx`, `src/store.css` | The pages and the design |
 | `public/pictures/` | Pictures, as `<name>-480.webp`, `-960`, `-1600`, `-2400` |
-| `.env.production` | The website's public values, written by setup. Commit it |
+| `.env.production` | The website's public values, written by setup. It belongs in the website's ZIP, and in Git |
 
 Commands: `npm run dev` (the demo, no accounts needed), `npm run build:demo`,
 `npm run build` (the real website; needs `.env.production`), `npm run doctor`,

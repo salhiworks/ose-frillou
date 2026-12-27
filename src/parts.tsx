@@ -130,7 +130,7 @@ export function Header({ onBag }: { onBag: () => void }) {
   return <>
     <a className="skip" href="#main">Skip to the page</a>
     <header className="top" {...sectionProps('header')}>
-      <Link href="/" className="wm" aria-label={`${info.storeName}, home`}>{info.storeName}</Link>
+      <Link href="/" className={`wm${info.storeName.length > 14 ? ' long' : ''}${/\S{13,}/.test(info.storeName) ? ' long-word' : ''}`} aria-label={`${info.storeName}, home`}>{info.storeName}</Link>
       <nav aria-label="Main">{items}</nav>
       {mode === 'demo' ? <a className="owner" href="/admin/">Demo: owner’s side</a> : null}
       <a className="bagb" href="/cart" onClick={(e) => { if (path !== '/cart' && path !== '/checkout' && !e.metaKey && !e.ctrlKey) { e.preventDefault(); onBag(); } }}>Bag <b key={n}>{n}</b><span className="sr"> {n === 1 ? 'item' : 'items'}</span></a>
@@ -146,7 +146,7 @@ export function Header({ onBag }: { onBag: () => void }) {
 export function Footer() {
   const { info, mode, collections } = useStore(), { line } = useSection<{ line?: string }>('footer');
   return <footer className="foot" {...sectionProps('footer')}>
-    <div className="f"><p className={`wm ${lengthOf(info.storeName)}`}>{info.storeName}</p>
+    <div className="f"><p className={`wm ${lengthOf(info.storeName)}${/\S{13,}/.test(info.storeName) ? ' long-word' : ''}`}>{info.storeName}</p>
       <nav aria-label="Shop">{collections.slice(0, 6).map((c) => <Link key={c.slug} href={`/collections/${c.slug}`}>{c.title}</Link>)}</nav>
       <nav aria-label="Help"><Link href="/allergens">Allergens</Link><Link href="/delivery">Delivery</Link><Link href="/returns">Returns</Link><Link href="/about">About</Link></nav>
       <address>{line ? <p>{line}</p> : null}{info.contactEmail ? <a href={`mailto:${info.contactEmail}`}>{info.contactEmail}</a> : null}{info.contactPhone ? <a href={`tel:${info.contactPhone}`}>{info.contactPhone}</a> : null}{info.pickup?.address ? <span>{info.pickup.address}</span> : null}</address></div>

@@ -16,18 +16,20 @@ Frillou is a made-up brand. You turn it into yours.
 | Account | What it does | Cost to start |
 | --- | --- | --- |
 | [Claude](https://claude.com) | Changes the shop and runs the setup for you | Your plan |
-| [GitHub](https://github.com) | Keeps your shop's files | Free |
 | [Supabase](https://supabase.com) | Products, orders and your sign-in | Free to learn. Use Pro before you take real orders: a free project can pause and has no backups |
 | [Resend](https://resend.com) | Order emails | Free for up to 100 a day |
 | [Hostinger](https://www.hostinger.com) | Puts the website online, at your own address | A web hosting plan |
 
-Stripe (cards) and Cloudflare Turnstile (extra bot protection) are optional.
+Stripe (cards), Cloudflare Turnstile (extra bot protection) and GitHub (a
+private copy of your files) are optional.
 Without Stripe, customers can pay by bank transfer, on delivery or at pickup.
 
 ## From this folder to an open shop
 
-**1. Get your own copy.** On GitHub, press **Use this template** and make the
-new repository private. Open it in Claude Code.
+**1. Get your own copy.** On GitHub, press **Code**, then **Download
+ZIP**. You don't need an account. Extract it and open the folder in Claude
+Code. (Do you use GitHub? Then you can press **Use this template** and
+make the new repository private.)
 
 **2. See it.** Tell Claude: *Install this shop and open the demo.*
 
@@ -55,11 +57,14 @@ only send. In Supabase: **Edge Functions, Secrets**, add it with the name
 `RESEND_API_KEY`. Never paste the key into a chat. Then tell Claude: *Email is
 ready. Send it from orders@example.com.*
 
-**8. Put the website online.** Ask Claude to save your changes to GitHub. In
-Hostinger: **Websites, Add website, Web App, Import Git repository**. Choose
-your repository. Build command `npm run build`, output folder `dist`, Node.js
-22 or newer. Then connect your domain. If the address is not the one from step
-5, tell Claude the new one and ask it to run setup again.
+**8. Put the website online.** Tell Claude: *Pack this website as a ZIP for
+Hostinger, with package.json at the top. Keep .env.production. Leave out
+node_modules, dist, .git and anything private.* In Hostinger: **Websites, Add
+website, Web app**. Choose your domain, then **Upload your files**, and select
+the ZIP. Build command `npm run build`, output folder `dist`, Node.js 22 or
+newer. If the address is not the one from step 5, tell Claude the new one, ask
+it to run setup again, and upload a new ZIP. (With GitHub: ask Claude to save
+your changes there, and choose **Import your Git repository** instead.)
 
 **9. Open the shop.** Go to `/admin/` on your website and sign in. You add a
 second sign-in step with an authenticator app, and the dashboard lists what is
@@ -74,9 +79,13 @@ Everything daily happens in the dashboard: orders, products, stock, prices,
 words and pictures. Shoppers see changes at once.
 
 Search engines read the pages that were written when the website was last
-built. `.github/workflows/refresh.yml` looks once a day whether your shop
-changed and, if so, asks for a new build. To do it now: GitHub, **Actions,
-Refresh the website, Run workflow**, or press **Redeploy** in Hostinger.
+built. After you change products or prices, open your website in Hostinger,
+press **Redeploy** and choose **Use previous files**.
+
+If Hostinger builds from your GitHub repository, this happens by itself:
+`.github/workflows/refresh.yml` looks once a day whether your shop changed and,
+if so, asks for a new build. To do it now: GitHub, **Actions, Refresh the
+website, Run workflow**.
 
 ## Before you take real orders
 

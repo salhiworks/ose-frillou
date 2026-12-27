@@ -471,3 +471,17 @@ body{margin:0;background:#fff}
 }
 @media (max-height:700px) and (min-width:901px){.store .open h1{font-size:clamp(44px,6.4vw,140px)}}
 @media (prefers-reduced-motion:reduce){.store *,.store *::before,.store *::after{animation:none!important;transition:none!important}}
+
+/* A long name is set smaller and wraps between its words, so it is never cut and the buttons keep their place. Shorter names look the same as before. */
+@media (max-width:900px) {
+  .top>:is(.bagb,.m) { flex:none }
+  .top .wm.long { min-width:0;max-width:none;font-size:21px;overflow-wrap:anywhere }
+}
+@media (max-width:359px) { .top .wm.long { font-size:16px } }
+
+/* One very long word: a little smaller, so it stays in one piece. */
+@media (max-width:900px) {
+  .top .wm.long-word { font-size:min(19px,4.05vw) }
+  .f .wm.long-word { font-size:min(40px,10vw) }
+}
+@media (min-width:901px) { .f .wm.long-word { font-size:clamp(30px,3.4vw,64px) } }
